@@ -1,0 +1,72 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе Утро</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="logo__icon">☕</span>
+            <span class="logo__text">Кафе Утро</span>
+        </a>
+        <nav class="nav">
+            <a href="#" class="nav__link nav__link--active">Главная</a>
+            <a href="#menu" class="nav__link">Меню</a>
+            <a href="#about" class="nav__link">О нас</a>
+            <a href="#contacts" class="nav__link">Контакты</a>
+        </nav>
+        <a href="#booking" class="btn btn--small header__btn">Забронировать стол</a>
+        <button class="burger" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Вкусные завтраки
+                    <span class="hero__accent">каждый день</span>
+                </h1>
+                <p class="hero__text">Ароматный кофе, свежая выпечка и уютная атмосфера.</p>
+                <a href="#booking" class="btn hero__btn">Забронировать стол</a>
+            </div>
+            <div class="hero__image">
+                <img src="images/hero.jpg" alt="Чашка капучино и свежий круассан">
+            </div>
+        </section>
+        <section class="features" id="about">
+            <article class="card">
+                <div class="card__icon">☕</div>
+                <div class="card__body">
+                    <h3 class="card__title">Свежий кофе</h3>
+                    <p class="card__text">Лучшие зерна каждый день.</p>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card__icon">🥐</div>
+                <div class="card__body">
+                    <h3 class="card__title">Свежая выпечка</h3>
+                    <p class="card__text">Ароматные круассаны и десерты.</p>
+                </div>
+            </article>
+            <article class="card" id="contacts">
+                <div class="card__icon">📍</div>
+                <div class="card__body">
+                    <h3 class="card__title">Уютное место</h3>
+                    <p class="card__text">Идеально для работы и встреч.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
+```
